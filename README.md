@@ -1,4 +1,8 @@
-# DiabetaWatch — ML Models
+# DiabetaWatch
+
+A wearable health watch that predicts or serves as a risk indicator monitor for both Diabetes and then Hypertension.
+
+## DiabetaWatch — ML Models
 
 Type 2 Diabetes and Hypertension risk classifiers for the DiabetaWatch
 wearable, as described in Section 4.1 of the Supervisor Progress Report.
